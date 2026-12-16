@@ -1,4 +1,4 @@
-# 全球腐败感知指数（CPI）
+# 全球清廉指数（CPI）
 
 本仓库提供全球腐败感知指数（Corruption Perceptions Index）的历史数据。
 
